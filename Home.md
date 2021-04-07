@@ -22,9 +22,9 @@ The system is composed of:
 The center of the system is the microcontroller, here all the other parts will be connected to and where the interlock logic will run. And it's very simple, everytime that any sensor indicates something the microcontroler will open the relay that delivers power to the 3D printer, shuting it down.
 
 In this first version, we will use as sensors:
-2 x Flame sensors installed in your printer
-1 x Smoke detector  
-1 x Emergency push button
+*  2 x Flame sensors installed in your printer;
+*  1 x Smoke detector;
+*  1 x Emergency push button.
 
 ## Shoping list
 
@@ -55,6 +55,6 @@ In this first version, we will use as sensors:
 1. 1 x KRE screw terminal block 2.54
 1. 1 x Dupond 4 pin male conector
 1. 1 x Dupond 3 pin male conector
-1. 1 x Dupond 4 ways famale jump wires
-1. 1 x Dupond 3 ways famale jump wires
+1. 1 x Dupond 4 ways female jump wires
+1. 1 x Dupond 3 ways female jump wires
 
