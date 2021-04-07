@@ -8,7 +8,7 @@ WARNING: Before you start, be aware that some circuit parts will be powered with
 
 The purpose of your Safety Printer is to shutdown your printer if something went wrong, to mitigate an incident that has already happened reducing its impact or even prevent that incident from happening.
 
-Like any electrical part, your Safety Printer can fail, but our goal is: every time it happens, it should shutsdowns the printer. So remember to test not only whether your sensors are working, but also what happens if each one of them fails.
+Like any electrical part, your Safety Printer can fail, but our goal is: every time it happens, it should shutsdowns the printer. So remember to test not only whether your sensors are working, but also what happens if each one of them fails. I.e. your smoke detector must alarm if you remove the power supply wire.
 
 In order to archieve that objective, we will try to always keep things energized during normal operation and remove that power, opening the circuit to alarm/trip conditions. Keeping your project that way, every time a wire breaks you will know, because the Safety Printer will shutdown the 3D printer. Although this behavior is something that we don't want, it's better than having a broken wire and everything running fine until an incident happens and the system doesn't work. Remember: your Safety Printer is something that your printer don't need in a normal operation, so any problem with it is hard to find, unlike the main controller wich any failure will directly impact yout printing.
 
