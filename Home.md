@@ -24,20 +24,23 @@ The center of the system is the microcontroller, here all the other parts will b
 In this first version, we will use as sensors:
 *  2 x Flame sensors installed in your printer;
 *  1 x Smoke detector;
-*  1 x Emergency push button.
+*  1 x Emergency push button;
+*  1 x Hot End temperature sensor.
 
 ## Shoping list
 
 ### Mandatory Parts:
 
 1. 1 x Arduino nano
+1. 1 x Relay module
 1. 1 x Smoke detector
 1. 1 x Step up buck dc converter
-1. 1 x Relay module
+1. 2 x IR flame detectors module for arduino
 1. 1 x Emergency push button
-1. 2 x IR flame detectors
+1. 1 x NTC 3950 100k thermistor
 1. 3 x 1K 1/4 resistors
 1. 2 x 470R 1/4 resistors
+1. 1 x 4K7 1/4 resistor
 1. 1 x Red LED
 1. 1 x Yellow LED
 1. 1 x Push button
