@@ -8,26 +8,28 @@ The are two type of commands:
 
 All commands must start with "&lt;" and finish with "&gt;", can have up to 4 argumments and they are case insensitive. The basic syntax is:
 
-_&lt;argument1 argument2 argument3 argument4&gt;_
+`<argument1 argument2 argument3 argument4>`
+
+***
 
 ## Available Commands:
 ### C1: Reset trip (shutdown) condition.
-Syntax: &lt;C1&gt;
+Syntax: `<C1>`
 
 ### C2: Serial TRIP.
-Syntax: &lt;C2&gt;
+Syntax: `<C2>`
 
 ### C3: Enable or disable sensor(s)
-Syntax: &lt;C3 A1 A2&gt;`</br>`
-where:`</br>`
-A1: the sensor index number or "all" to change all sensor enable status at once;`</br>`
-A2: "on" or "off" to enable os disable A1 sensor.`</br>`
-Example:`</br>`
-&lt;C3 1 off&gt;`</br>`
+Syntax: `<C3 A1 A2>`
+where:
+A1: the sensor index number or "all" to change all sensor enable status at once;
+A2: "on" or "off" to enable os disable A1 sensor.
+Example:
+&lt;C3 1 off&gt;
 Disables sensor 1.
 
 ### C4: Change sensor alarm set point
-Syntax: &lt;C4 A1 A2&gt;
+Syntax: `<C4 A1 A2>`
 where:
 A1: the sensor index number;
 A2: new alarm Set point.
@@ -38,30 +40,31 @@ Changes sensor 1 alarm set point to 290ºC
 Changes sensor 1 alarm set point to 0 (digital off signal)
 
 ### C5: Save changes to EEPROM
-Syntax: &lt;C5&gt;
+Syntax: `<C5>`
 
 ### C6: Turn printer on/off.
-Syntax: &lt;C6 A1&gt;
+Syntax: `<C6 A1>`
 where:
 A1: "on" or "off" to respectively turns printer ON or OFF.
 Example:
 &lt;C6 off&gt;
 Turns printer off.
 
+***
 
 ## Available Requests:
 ### R1: Return sensor updated status.
-Syntax: &lt;R1&gt;
+Syntax: `<R1>`
 Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}
 PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
 
 ### R2: Return sensor labels an types.
-Syntax: &lt;R2&gt;
+Syntax: `<R2>`
 Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}
 PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
 
 ### R3: Return sensor information for humans.
-Syntax: &lt;R3&gt;
+Syntax: `<R3>`
 
 ### R4: Return firmware version and release date.
-Syntax: &lt;R4&gt;
+Syntax: `<R4>`
