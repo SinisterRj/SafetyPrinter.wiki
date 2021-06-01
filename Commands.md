@@ -6,62 +6,62 @@ The are two type of commands:
 * "Commands" that make changes in the Safety Printer MCU, all started by "C" letter;
 * "Requests" that asks for updated information about the Safety Printer MCU and its sensord, all started by "R" letter.
 
-All commands must start with "<" and finish with ">", can have up to 4 argumments and they are case insensitive. The basic syntax is:
+All commands must start with "&lt;" and finish with "&gt;", can have up to 4 argumments and they are case insensitive. The basic syntax is:
 
-_<command argument1 argument2 argument3 argument4>_
+_&lt;argument1 argument2 argument3 argument4&gt;_
 
 ## Available Commands:
-C1: Reset trip (shutdown) condition.
-Syntax: <C1>
+### C1: Reset trip (shutdown) condition.
+Syntax: &lt;C1&gt;
 
-C2: Serial TRIP command.
-Syntax: <C2>
+### C2: Serial TRIP.
+Syntax: &lt;C2&gt;
 
-C3: Enable or disable sensor(s)
-Syntax: <C3 A1 A2>
+### C3: Enable or disable sensor(s)
+Syntax: &lt;C3 A1 A2&gt;
 where:
 A1: the sensor index number or "all" to change all sensor enable status at once;
 A2: "on" or "off" to enable os disable A1 sensor.
 Example: 
-<C3 1 off> 
+&lt;C3 1 off&gt; 
 Disables sensor 1.
 
-C4: Change sensor alarm set point
-Syntax: <C4 A1 A2>
+### C4: Change sensor alarm set point
+Syntax: &lt;C4 A1 A2&gt;
 where:
 A1: the sensor index number;
 A2: new alarm Set point.
 Example:
-<C4 0 290>
+&lt;C4 0 290&gt;
 Changes sensor 1 alarm set point to 290ºC
-<C4 1 0>
+&lt;C4 1 0&gt;
 Changes sensor 1 alarm set point to 0 (digital off signal)
 
-C5: Save changes to EEPROM
-Syntax: <C5>
+### C5: Save changes to EEPROM
+Syntax: &lt;C5&gt;
 
-C6: Turn printer on/off.
-Syntax: <C6 A1>
+### C6: Turn printer on/off.
+Syntax: &lt;C6 A1&gt;
 where:
 A1: "on" or "off" to respectively turns printer ON or OFF.
 Example:
-<C6 off>
+&lt;C6 off&gt;
 Turns printer off.
 
 
 ## Available Requests:
-R1: Return sensor updated status.
-Syntax: <R1>
+### R1: Return sensor updated status.
+Syntax: &lt;R1&gt;
 Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}
 PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
 
-R2: Return sensor labels an types.
-Syntax: <R2>
+### R2: Return sensor labels an types.
+Syntax: &lt;R2&gt;
 Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}
 PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
 
-R3: Return sensor information for humans.
-Syntax: <R3>
+### R3: Return sensor information for humans.
+Syntax: &lt;R3&gt;
 
-R4: Return firmware version and release date.
-Syntax: <R4>
+### R4: Return firmware version and release date.
+Syntax: &lt;R4&gt;
