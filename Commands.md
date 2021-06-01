@@ -18,13 +18,13 @@ Syntax: &lt;C1&gt;
 Syntax: &lt;C2&gt;
 
 ### C3: Enable or disable sensor(s)
-Syntax: &lt;C3 A1 A2&gt;</br>
-where:</br>
-A1: the sensor index number or "all" to change all sensor enable status at once;</br>
-A2: "on" or "off" to enable os disable A1 sensor.</br>
-Example: </br>
-&lt;C3 1 off&gt; </br>
-Disables sensor 1.</br>
+Syntax: &lt;C3 A1 A2&gt;`</br>`
+where:`</br>`
+A1: the sensor index number or "all" to change all sensor enable status at once;`</br>`
+A2: "on" or "off" to enable os disable A1 sensor.`</br>`
+Example:`</br>`
+&lt;C3 1 off&gt;`</br>`
+Disables sensor 1.
 
 ### C4: Change sensor alarm set point
 Syntax: &lt;C4 A1 A2&gt;
