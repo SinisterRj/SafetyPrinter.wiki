@@ -20,48 +20,52 @@ Syntax: `<C1>`
 Syntax: `<C2>`
 
 ### C3: Enable or disable sensor(s)
-Syntax: `<C3 A1 A2>`
-where:
-A1: the sensor index number or "all" to change all sensor enable status at once;
-A2: "on" or "off" to enable os disable A1 sensor.
-Example:
-&lt;C3 1 off&gt;
-Disables sensor 1.
+Syntax: `<C3 A1 A2>`\
+... where:\
+A1: the sensor index number or "all" to change all sensor enable status at once;\
+A2: "on" or "off" to enable os disable A1 sensor.\
+\
+Example:\
+&lt;C3 1 off&gt;\
+Disables sensor 1.\
 
 ### C4: Change sensor alarm set point
-Syntax: `<C4 A1 A2>`
-where:
-A1: the sensor index number;
-A2: new alarm Set point.
-Example:
-&lt;C4 0 290&gt;
-Changes sensor 1 alarm set point to 290ºC
-&lt;C4 1 0&gt;
-Changes sensor 1 alarm set point to 0 (digital off signal)
+Syntax: `<C4 A1 A2>`\
+... where:\
+A1: the sensor index number;\
+A2: new alarm Set point.\
+\
+Example:\
+&lt;C4 0 290&gt;\
+Changes sensor 1 alarm set point to 290ºC\
+\
+&lt;C4 1 0&gt;\
+Changes sensor 1 alarm set point to 0 (digital off signal)\
 
 ### C5: Save changes to EEPROM
 Syntax: `<C5>`
 
 ### C6: Turn printer on/off.
-Syntax: `<C6 A1>`
-where:
-A1: "on" or "off" to respectively turns printer ON or OFF.
-Example:
-&lt;C6 off&gt;
-Turns printer off.
+Syntax: `<C6 A1>`\
+... where:\
+A1: "on" or "off" to respectively turns printer ON or OFF.\
+\
+Example:\
+&lt;C6 off&gt;\
+Turns printer off.\
 
 ***
 
 ## Available Requests:
 ### R1: Return sensor updated status.
-Syntax: `<R1>`
-Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}
-PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
+Syntax: `<R1>`\
+Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}\
+PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R2: Return sensor labels an types.
-Syntax: `<R2>`
-Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}
-PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
+Syntax: `<R2>`\
+Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}\
+PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R3: Return sensor information for humans.
 Syntax: `<R3>`
