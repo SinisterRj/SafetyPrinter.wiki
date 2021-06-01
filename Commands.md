@@ -11,7 +11,57 @@ All commands must start with "<" and finish with ">", can have up to 4 argumment
 _<command argument1 argument2 argument3 argument4>_
 
 ## Available Commands:
-C1:
-Syntax <C1>
+C1: Reset trip (shutdown) condition.
+Syntax: <C1>
+
+C2: Serial TRIP command.
+Syntax: <C2>
+
+C3: Enable or disable sensor(s)
+Syntax: <C3 A1 A2>
+where:
+A1: the sensor index number or "all" to change all sensor enable status at once;
+A2: "on" or "off" to enable os disable A1 sensor.
+Example: 
+<C3 1 off> 
+Disables sensor 1.
+
+C4: Change sensor alarm set point
+Syntax: <C4 A1 A2>
+where:
+A1: the sensor index number;
+A2: new alarm Set point.
+Example:
+<C4 0 290>
+Changes sensor 1 alarm set point to 290ºC
+<C4 1 0>
+Changes sensor 1 alarm set point to 0 (digital off signal)
+
+C5: Save changes to EEPROM
+Syntax: <C5>
+
+C6: Turn printer on/off.
+Syntax: <C6 A1>
+where:
+A1: "on" or "off" to respectively turns printer ON or OFF.
+Example:
+<C6 off>
+Turns printer off.
+
 
 ## Available Requests:
+R1: Return sensor updated status.
+Syntax: <R1>
+Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}
+PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
+
+R2: Return sensor labels an types.
+Syntax: <R2>
+Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}
+PS: Part between brackets ({}) will be repeated for each sensor registered in the firmware.
+
+R3: Return sensor information for humans.
+Syntax: <R3>
+
+R4: Return firmware version and release date.
+Syntax: <R4>
