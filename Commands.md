@@ -12,6 +12,8 @@ All commands must start with "&lt;" and finish with "&gt;", can have up to 4 arg
 
 ***
 
+**Warning:** Before start using commands be aware that no commands asks user for confirmation and any misconfiguration can shutdown your printer in the middle of a print or disable a safety function. So it's recommended to use commands only when printer is not printing and test the changes to validate it after it's done.
+
 ## Available Commands:
 ### C1: Reset trip (shutdown) condition.
 Syntax: `<C1>`
@@ -54,17 +56,36 @@ Example:\
 &lt;C6 off&gt;\
 Turns printer off.\
 
+### C7: Change sensor shutdown timer (time delay between an alarm status is detected and the shutdown action)
+Syntax: `<C7 A1 A2>`\
+... where:\
+A1: the sensor index number;\
+A2: new shutdown timer in miliseconds.\
+\
+Example:\
+&lt;C7 0 500&gt;\
+Changes sensor 1 shutdown timer to 500 ms.\
+\
+
+### C8: Return sensor(s) enabled status and alarm set point and timer to standard values (defined when firmware was compiled).
+Syntax: `<C8 A1>`\
+... where:\
+A1: the sensor index number or "all" to change all sensor at once;\
+\
+Example:\
+&lt;C3 1 off&gt;\
+Disables sensor 1.\
 ***
 
 ## Available Requests:
 ### R1: Return sensor updated status.
 Syntax: `<R1>`\
-Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}\
+Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}"\
 PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R2: Return sensor labels an types.
 Syntax: `<R2>`\
-Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}\
+Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}"\
 PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R3: Return sensor information for humans.
