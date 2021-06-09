@@ -27,7 +27,7 @@ In this first version, we will use as sensors:
 *  1 x Emergency push button;
 *  1 x Hot End temperature sensor.
 
-## Shoping list
+## Shopping list
 
 ### Mandatory Parts:
 
