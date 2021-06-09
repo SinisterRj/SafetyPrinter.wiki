@@ -1,4 +1,8 @@
-Unfortunately there is no place where you can buy a Safety Printer MCU, so you must assemble your own. You will need some basic electronics skills to do it (like soldering).
+Unfortunately there is no place where you can buy a Safety Printer MCU, so you must assemble your own. You will need some basic electronics skills to do it (like soldering). At the end, you will have something like this:
+
+
+<img src="https://user-images.githubusercontent.com/81830673/121417427-42c18200-c940-11eb-8618-6fe87789af70.jpg" alt="Partial Hot End assembly" width="400">\
+_Partial Hot End assembly with 2 redundant thermistors installed._
 
 ## Shopping list
 
