@@ -22,27 +22,30 @@ Syntax: `<C1>`
 Syntax: `<C2>`
 
 ### C3: Enable or disable sensor(s)
+Keeps sensors reading but avoid it to trigger the shutdown action.
 Syntax: `<C3 A1 A2>`\
 ... where:\
 A1: the sensor index number or "all" to change all sensor enable status at once;\
 A2: "on" or "off" to enable os disable A1 sensor.\
-\
+
 Example:\
 &lt;C3 1 off&gt;\
-Disables sensor 1.\
+Disable sensor 1.
 
 ### C4: Change sensor alarm set point
+The alarm set point is the value wich the sensor actual readed value is compared to decide if it s safe or not.
+i.e. a hot end temperature sensor with set point of 280ºC will be considered normal for all temperature reading bellow 280ºC and will trigger the alarm for any reading equal or greater than 280ºC.
 Syntax: `<C4 A1 A2>`\
 ... where:\
 A1: the sensor index number;\
-A2: new alarm Set point.\
-\
+A2: new alarm Set point.
+
 Example:\
 &lt;C4 0 290&gt;\
-Changes sensor 1 alarm set point to 290ºC\
-\
+Changes sensor 1 alarm set point to 290ºC
+
 &lt;C4 1 0&gt;\
-Changes sensor 1 alarm set point to 0 (digital off signal)\
+Changes sensor 1 alarm set point to 0 (digital off signal)
 
 ### C5: Save changes to EEPROM
 Syntax: `<C5>`
@@ -50,31 +53,33 @@ Syntax: `<C5>`
 ### C6: Turn printer on/off.
 Syntax: `<C6 A1>`\
 ... where:\
-A1: "on" or "off" to respectively turns printer ON or OFF.\
-\
+A1: "on" or "off" to respectively turns printer ON or OFF.
+
 Example:\
 &lt;C6 off&gt;\
-Turns printer off.\
+Turns printer off.
 
-### C7: Change sensor shutdown timer (time delay between an alarm status is detected and the shutdown action)
+### C7: Change sensor shutdown timer
+The shutdown timer is the time delay between an alarm status is detected and the shutdown action.\
 Syntax: `<C7 A1 A2>`\
 ... where:\
 A1: the sensor index number;\
-A2: new shutdown timer in miliseconds.\
-\
+A2: new shutdown timer in miliseconds.
+
 Example:\
 &lt;C7 0 500&gt;\
-Changes sensor 1 shutdown timer to 500 ms.\
-\
+Changes sensor 1 shutdown timer to 500 ms.
 
-### C8: Return sensor(s) enabled status and alarm set point and timer to standard values (defined when firmware was compiled).
+### C8: Return sensor(s) setings to standard.
+Using this command user will turn enabled status, alarm set point and timer to standard values (defined when firmware was compiled).\
 Syntax: `<C8 A1>`\
 ... where:\
-A1: the sensor index number or "all" to change all sensor at once;\
-\
+A1: the sensor index number or "all" to change all sensor at once;
+
 Example:\
 &lt;C3 1 off&gt;\
-Disables sensor 1.\
+Disables sensor 1.
+
 ***
 
 ## Available Requests:
