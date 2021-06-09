@@ -16,11 +16,26 @@ To be able to install a second temperature sensor on your hot end you probably w
 _Drilled Creality MK8 hot end._
 
 <img src="https://user-images.githubusercontent.com/81830673/121417427-42c18200-c940-11eb-8618-6fe87789af70.jpg" alt="Partial Hot End assembly" width="400">\
-_Partial Hot End assembly._
+_Partial Hot End assembly with 2 redundant thermistors installed._
 
 <img src="https://user-images.githubusercontent.com/81830673/121417438-46550900-c940-11eb-96dc-c5b07dc1a51e.jpg" alt="Hot End Full assembly" width="400">\
 _Hot End Full assembly_
 
 ## Mitigation Sensors:
-The aim of these kind of sensors is REDUCE the impact of an accident, reducing the damage provoked by remove energy as soon as possible from the system. It means that when a mitigation sensor triggers the accident already HAPPENED and the USER must take some action IMMEDIATELY. 
+The aim of these kind of sensors is REDUCE the impact of an accident, reducing the damage provoked by remove energy as soon as possible from the system. It means that when a mitigation sensor triggers the accident already HAPPENED and the USER must take some action IMMEDIATELY.
+
+### Smoke Detector
+
+There are two types of smoke alarms in general use for home smoke alarms: photoelectric and ionization. These smoke alarms sense the presence of smoke differently and you can find more information at [NFPA (National Fire Protection Association)](https://www.nfpa.org/Public-Education/Staying-safe/Safety-equipment/Smoke-alarms/Ionization-vs-photoelectric).
+
+On electronics side, all we need is a detector powered by 12 or 24 Vdc (so we don't need to worry about batteries) and with "normaly open dry contact" output with its signal. These are usualy the simpler detectors available.
+
+Acquire your smoke detector from a reliable manufacturer. Don't use cheap "arduino modules" as a smoke detector.
+
+You must find a good place to install it aswell. As closest the smoke detector stays from the printer, soon it will alarm. If your printer has an enclousure it's a good ideia to put the smoke detector inside of it. And remember: hot smoke always go up, so the smoke detector must be placed in a higher place than the printer itself.
+
+### Emergency Button
+
+It's a good ideia to have an emergency button a few meters from the printer to turn it OFF remotely in a case of fire. A emergency mushroom retentive push button with a normaly open dry contact will do the job.
+
 
