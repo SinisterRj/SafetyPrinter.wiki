@@ -44,3 +44,8 @@ _Main board bottom_
 1. 1 x Dupond 4 ways female jump wires
 1. 1 x Dupond 3 ways female jump wires
 
+## Schematics
+
+You can find the updated schematics on the "schematics" folder of this project on git-hub:
+[Schematics](https://github.com/SinisterRj/SafetyPrinter/tree/main/Schematics)
+
