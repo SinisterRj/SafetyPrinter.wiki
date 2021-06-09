@@ -23,18 +23,20 @@ Syntax: `<C2>`
 
 ### C3: Enable or disable sensor(s)
 Keeps sensors reading but avoid it to trigger the shutdown action.
+
 Syntax: `<C3 A1 A2>`\
 ... where:\
 A1: the sensor index number or "all" to change all sensor enable status at once;\
-A2: "on" or "off" to enable os disable A1 sensor.\
+A2: "on" or "off" to enable os disable A1 sensor.
 
 Example:\
 &lt;C3 1 off&gt;\
 Disable sensor 1.
 
 ### C4: Change sensor alarm set point
-The alarm set point is the value wich the sensor actual readed value is compared to decide if it s safe or not.
-i.e. a hot end temperature sensor with set point of 280ºC will be considered normal for all temperature reading bellow 280ºC and will trigger the alarm for any reading equal or greater than 280ºC.
+The alarm set point is the value wich the sensor actual readed value is compared to decide if it s safe or not.\
+i.e. a hot end temperature sensor with set point of 280ºC will be considered normal for all temperature reading bellow 280ºC and will trigger the alarm for any reading equal or greater than 280ºC. For digital sensors, it represents the digital state wich triggers the alarm (0 or 1).\
+
 Syntax: `<C4 A1 A2>`\
 ... where:\
 A1: the sensor index number;\
@@ -42,10 +44,10 @@ A2: new alarm Set point.
 
 Example:\
 &lt;C4 0 290&gt;\
-Changes sensor 1 alarm set point to 290ºC
+Changes sensor 1 alarm set point to 290ºC.
 
 &lt;C4 1 0&gt;\
-Changes sensor 1 alarm set point to 0 (digital off signal)
+Changes sensor 1 alarm set point to 0 (digital off signal).
 
 ### C5: Save changes to EEPROM
 Syntax: `<C5>`
