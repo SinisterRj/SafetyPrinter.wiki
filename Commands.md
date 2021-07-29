@@ -98,5 +98,6 @@ PS: Part between braces {} will be repeated for each sensor registered in the fi
 ### R3: Return sensor information for humans.
 Syntax: `<R3>`
 
-### R4: Return firmware version and release date.
+### R4: Return firmware information.
 Syntax: `<R4>`
+Answer format: "R4:#[Firmware version],[Release date],[EEprom structure version],[Communications Protocol version],"\
