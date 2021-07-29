@@ -99,5 +99,5 @@ PS: Part between braces {} will be repeated for each sensor registered in the fi
 Syntax: `<R3>`
 
 ### R4: Return firmware information.
-Syntax: `<R4>`
+Syntax: `<R4>`\
 Answer format: "R4:#[Firmware version],[Release date],[EEprom structure version],[Communications Protocol version],"\
