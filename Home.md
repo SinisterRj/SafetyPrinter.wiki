@@ -34,4 +34,5 @@ In this first version, we will use as sensors:
 *  2 x Flame sensors;
 *  1 x Smoke detector;
 *  1 x Emergency push button;
-*  1 x Hot End temperature sensor.
+*  1 x Hot End temperature sensor;
+*  1 x Hot Bed temperature sensor.
