@@ -11,14 +11,18 @@ _Main board bottom_
 
 ## Power relay
 
-One of the most important parts of the Safety Printer is the printer shutdown relay. It is responsible for turning off the printer when something unwanted happens (any sensor detects an abnormal situation). Ideally it must be installed before the power supply in order to mitigate a power supply failure. Therefore, you must select a relay with suitable specifications. The main concerns are:
+One of the most important parts of the Safety Printer is the printer shutdown relay. It is responsible for turning off the printer when something unwanted happens (any sensor detects an abnormal situation). Ideally it must be installed before the power supply in order to mitigate a power supply failure. Therefore, you must select a relay with suitable specifications. The main concerns are:\
 1. Type: electromechanical relays with normal open contact will do the job well and provide a nice audible feedback;
 1. Rated voltage: must be equal to or higher than the outlet in your home (usually 220Vac or 110Vac);
 1. Rated amperage: must be greater than the printer needs. Usually this information is recorded on the power supply;
 
 **WARNING:** High voltages (such as 220 or 110Vac) are dangerous and can cause severe injury or death. Never open powered electrical equipments enclosures or make any modifications unless you have a full understanding of what you are doing and the risks involved. 
 
+<img src="https://user-images.githubusercontent.com/81830673/127789316-fa61bedc-46b4-4038-9c61-423017e6a695.jpg" alt="Relay module connected to the PSU" width="400">\
+_Relay module connected to the PSU_
 
+<img src="https://user-images.githubusercontent.com/81830673/127789318-482e2edb-540d-4e6f-ae1c-bfe18f1615af.jpg" alt="Relay module inside PSU cover" width="400">\
+_Relay module inside PSU cover_
 
 ## Shopping list
 
