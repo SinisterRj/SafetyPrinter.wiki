@@ -1,6 +1,5 @@
 Unfortunately there is no place where you can buy a Safety Printer MCU, so you must assemble your own. You will need some basic electronics skills to do it (like soldering). At the end, you will have something like this:
 
-
 <img src="https://user-images.githubusercontent.com/81830673/121432010-88864680-c950-11eb-83a0-9adb8b8b4f0b.jpg" alt="Complete electronics assembly" width="400">\
 _Complete electronics assembly_
 
@@ -9,6 +8,17 @@ _Main board top_
 
 <img src="https://user-images.githubusercontent.com/81830673/121432028-8e7c2780-c950-11eb-94e6-bf818ea54b27.jpg" alt="Main board top" width="400">\
 _Main board bottom_
+
+## Power relay
+
+One of the most important parts of the Safety Printer is the printer shutdown relay. It is responsible for turning off the printer when something unwanted happens (any sensor detects an abnormal situation). Ideally it must be installed before the power supply in order to mitigate a power supply failure. Therefore, you must select a relay with suitable specifications. The main concerns are:
+1. Type: electromechanical relays with normal open contact will do the job well and provide a nice audible feedback;
+1. Rated voltage: must be equal to or higher than the outlet in your home (usually 220Vac or 110Vac);
+1. Rated amperage: must be greater than the printer needs. Usually this information is recorded on the power supply;
+
+**WARNING:** High voltages (such as 220 or 110Vac) are dangerous and can cause severe injury or death. Never open powered electrical equipments enclosures or make any modifications unless you have a full understanding of what you are doing and the risks involved. 
+
+
 
 ## Shopping list
 
