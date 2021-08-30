@@ -1,0 +1,3 @@
+## Test your project
+
+After flashing your firmware, assembling your board and connecting your sensors and power relay, now it's time to test everything. Remember to not only chek if everything works, but what happens when something fails. The espected behaviour is to have a shutdown when we disconnect our smoke detector. Test all the sensors in normal operation conditions (press the emergency shutdown button, use smoke detector test spray and light a mach to test flame detectors) and their failure (usually disconecting each sensor from the Safety MCU board). For externally powered sensors (as many smoke detectors) it's a good idea to test what happens if the power supply fails (disconnecting only the bulk converter).
