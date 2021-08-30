@@ -3,7 +3,6 @@ Basically, you must follow these steps to flash your firmware:
 1. Download the latest firmware version and tools;
 1. Edit the firmware to best suit your Safety Printer project;
 1. Flash the firmware;
-1. Test your project.
 
 ## Download
 
@@ -13,10 +12,10 @@ You will also need the [Arduino IDE](https://www.arduino.cc/en/software) (or ano
 
 ## Edit the firmware
 
-Before you compile and flash your firmware you need to change it to suit your project needs. Using the Arduino IDE you can edit SafetyPrinter.ino and change some parameters, i.e. all sensors informations such as, label, arduino pin, type of sensor, timer and alarm set point. 
-You can find more informations on each parameter inside of SafetyPrinter.ino.
+Before you compile and flash your firmware you need to change it to suit your project needs. Using the Arduino IDE you should edit only the Configuration.h file and change some parameters such as: sensor(s) label, sensor(s) arduino pin, sensor(s) type, sensor(s) timer and alarm set point. 
+You can find more informations on inside of Configuration.h.
 
-WARNING: Don't change anything bellow the "Don't change after this line" line or you can damage the firmware and you maybe not able to compile or have an unpredictable Safety Printer MCU behavior.
+WARNING: Don't change anything on other files or you can damage the firmware and you maybe not able to compile or have an unpredictable Safety Printer MCU behavior.
 
 ## Flash (write) the firmware
 
