@@ -13,7 +13,7 @@ Like any electrical part, your Safety Printer can fail, but our goal is: every t
 In order to archieve that objective, we will try to always keep things energized during normal operation and remove that power, opening the circuit to alarm/trip conditions. Keeping your project that way, every time a wire breaks you will know, because the Safety Printer will shutdown the 3D printer. Although this behavior is something that we don't want, it's better than having a broken wire and everything running fine until an incident happens and the system doesn't work. Remember: your Safety Printer is something that your printer don't need in a normal operation, so any problem with it is hard to find, unlike the main controller wich any failure will directly impact yout printing.
 
 
-## Why I need it?
+## Why do I need it?
 
 Even if your print have all the safety measures enabled in its firmware, such as thermal runaway protection (and you should enable all of them), it's not enough to prevent all possible causes that could start a fire at your home. Of course not even the Safety Printer can do that, but when we talk about risk management we always see what they call: [The Swiss cheese Model](https://en.wikipedia.org/wiki/Swiss_cheese_model). 
 
