@@ -1,5 +1,3 @@
-# Solve connection problems
-
 When you connect your Safety Printer MCU to Octoprint to use [Safety Printer plugin](https://plugins.octoprint.org/plugins/SafetyPrinter/) it is common to have some communication issues as Octoprint cannot differentiate your printer and SafetyPrinter MCU and sometimes tries to connect to Safety Printer MCU instead of printer. So here are some few steps to avoid this kind of problem:
 
 **Warning:** these instructions are related to Octoprint running in Linux host, such as Raspberry Pi (Octopi).
