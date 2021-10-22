@@ -101,3 +101,21 @@ Syntax: `<R3>`
 ### R4: Return firmware information.
 Syntax: `<R4>`\
 Answer format: "R4:#[Firmware version],[Release date],[EEprom structure version],[Communications Protocol version],"\
+
+***
+
+## Octoprint Terminal commands:
+
+These commands can be used only on Safety printer Terminal Tab on Octoprint plugin.
+
+### @connect:
+Syntax: `@connect`\
+Connects to Safety Printer MCU.
+
+### @disconnect: 
+Syntax: `@disconnect`\
+Disconnects from Safety Printer MCU.
+
+### @renew: 
+Syntax: `@renew`\
+Force to update all values.
