@@ -46,7 +46,7 @@ Example:\
 &lt;C4 0 290&gt;\
 Changes sensor 1 alarm set point to 290ºC.
 
-&lt;C4 1 0&gt;\
+&lt;SETPOINT 1 0&gt;\
 Changes sensor 1 alarm set point to 0 (digital off signal).
 
 ### C5: Save changes to EEPROM
@@ -113,10 +113,12 @@ Syntax: `<R5>`\
 Answer format: "R5:#[Free Memory],[MCU temperature],[MCU Supply Voltage],[Maximum Execution Time],[Average Execution Time],"\
 
 ### R6: Return Welcome message.
+Included on version 0.2.6.\
 Syntax: `<R6>`\
 Answer format: "R6:# Safety Printer MCU ver.[Firmware Version], release date: [Firmware Relesa date]"\
 
 ### R7: Return printer powered status (required for PSU control plugin).
+Included on version 0.2.6.\
 Syntax: `<R7>`\
 Answer format: "R7:# [Printer Power Status]"\
 
