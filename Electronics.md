@@ -46,6 +46,7 @@ _Relay module inside PSU cover_
 1. 1 x Power cable socket IEC 60320 C14 with 10A fuse
 1. 1 x Power cable IEC 60320 C13 10A
 1. 1 x Stripboard 4x6 cm with 2.54 pitch
+1. 1 x Electrolytic capacitor 10uF 25V
 
 ### Optional Parts
 
