@@ -93,12 +93,12 @@ Syntax: `<C9>` or `<FLASH>`
 ## Available Requests:
 ### R1: Return sensor updated status.
 Syntax: `<R1>`\
-Answer format: "R1:[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}"\
+Answer format: "R1:$[CRC]$[Interlock Status]{#[Index Number],[Enabled],[Alarm Active],[Actual Value],[Alarm Set Point],[Spare1],[Spare3]}"\
 PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R2: Return sensor labels an types.
 Syntax: `<R2>`\
-Answer format: "R2:{#[Index Number],[Label],[Type],[Spare2],[Spare4]}"\
+Answer format: "R2:$[CRC]${#[Index Number],[Label],[Type],[Spare2],[Spare4]}"\
 PS: Part between braces {} will be repeated for each sensor registered in the firmware.
 
 ### R3: Return sensor information for humans.
@@ -106,21 +106,21 @@ Syntax: `<R3>` or `<INFO>`
 
 ### R4: Return firmware information.
 Syntax: `<R4>`\
-Answer format: "R4:#[Firmware version],[Release date],[EEprom structure version],[Communications Protocol version],"\
+Answer format: "R4:$[CRC]$[Firmware version],[Release date],[EEprom structure version],[Communications Protocol version],"\
 
 ### R5: Return MCU warning status.
 Syntax: `<R5>`\
-Answer format: "R5:#[Free Memory],[MCU temperature],[MCU Supply Voltage],[Maximum Execution Time],[Average Execution Time],"\
+Answer format: "R5:$[CRC]$[Free Memory],[MCU temperature],[MCU Supply Voltage],[Maximum Execution Time],[Average Execution Time],"\
 
 ### R6: Return Welcome message.
 Included on version 0.2.6.\
 Syntax: `<R6>`\
-Answer format: "R6:# Safety Printer MCU ver.[Firmware Version], release date: [Firmware Relesa date]"\
+Answer format: "R6: Safety Printer MCU ver.[Firmware Version], release date: [Firmware Relesa date]"\
 
 ### R7: Return printer powered status (required for PSU control plugin).
 Included on version 0.2.6.\
 Syntax: `<R7>`\
-Answer format: "R7:# [Printer Power Status]"\
+Answer format: "R7: [Printer Power Status]"\
 
 ***
 
