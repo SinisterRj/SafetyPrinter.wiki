@@ -25,7 +25,7 @@ _Relay module connected to the PSU_
 <img src="https://user-images.githubusercontent.com/81830673/127789318-482e2edb-540d-4e6f-ae1c-bfe18f1615af.jpg" alt="Relay module inside PSU cover" width="400">\
 _Relay module inside PSU cover_
 
-## Shopping list
+## Bill of Materials
 
 ### Mandatory Parts:
 
