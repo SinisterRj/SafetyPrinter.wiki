@@ -33,56 +33,56 @@ _Relay module inside PSU cover_
 Safety Printer is a full customizable project, so the parts bellow are related to the recomended configuration that includes: 1 smoke detector, 2 flame detectors, 1 emergency button, 2 temperature sensors and 1 neopixel LED. If you plan to use different sensors, so the bill of materials will change.
 
 ### Sensors and related parts:
-1. 1 x Conventional 4-wire Smoke detector (ref. https://www.aliexpress.com/item/1452113191.html) and:
-- 1 x Step up buck dc converter (note 1) (ref. https://www.aliexpress.com/item/1005004177149903.html)
-- 1 x 1K 1/4 resistors
+1 x Conventional 4-wire Smoke detector (ref. https://www.aliexpress.com/item/1452113191.html) and:
+1 x Step up buck dc converter (note 1) (ref. https://www.aliexpress.com/item/1005004177149903.html)
+1 x 1K 1/4 resistors
 
-1. 2 x 3pin IR flame detectors module for arduino (ref. https://www.aliexpress.com/item/1005001579535254.html) and:
-- 2 x 1K 1/4 resistors
+2 x 3pin IR flame detectors module for arduino (ref. https://www.aliexpress.com/item/1005001579535254.html) and:
+2 x 1K 1/4 resistors
 
-1. 1 x Emergency push button (ref. https://pt.aliexpress.com/item/1005003292322260.html) and:
-- 1 x 1K 1/4 resistors
+1 x Emergency push button (ref. https://pt.aliexpress.com/item/1005003292322260.html) and:
+1 x 1K 1/4 resistors
 
-1. 2 x NTC 3950 100k thermistor (ref. https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html) and:
-- 2 x 4K7 1/4 resistor
+2 x NTC 3950 100k thermistor (ref. https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html) and:
+2 x 4K7 1/4 resistor
 
 Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
 
 ### Mandatory Parts:
 
-1. 1 x Arduino Uno or Nano
-1. 1 x 5V Relay module (ref. https://www.aliexpress.com/item/32649659086.html)
-1. 1 x Push button (ref. https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html)
-1. 1 x 1K 1/4 resistor
-1. 1 x Electrolytic capacitor 10uF 25V
-1. 1 x WS2812B LED chip PCB (ref.: https://www.aliexpress.com/item/1005002657432751.html)
-1. 1 x 330R 1/4 resistor
-
+1 x Arduino Uno or Nano
+1 x 5V Relay module (ref. https://www.aliexpress.com/item/32649659086.html)
+1 x Push button (ref. https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html)
+1 x 1K 1/4 resistor
+1 x Electrolytic capacitor 10uF 25V
+1 x WS2812B LED chip PCB (ref.: https://www.aliexpress.com/item/1005002657432751.html)
+1 x 330R 1/4 resistor
 
 ### Parts for Stripboard:
 
-1. 1 x Stripboard 4x6 cm with 2.54 pitch
-1. 2 x JST 3 pin 2.54 male connectors
-1. 2 x JST 3 pin 2.54 female connectors
-1. 1 x JST 4 pin 2.54 male connectors
-1. 1 x JST 4 pin 2.54 female connectors
-1. 1 x KRE screw terminal block 2.54
-1. 1 x Dupond 4 pin male conector
-1. 1 x Dupond 3 pin male conector
-1. 2 x Dupond 2 pin male conector
-1. 1 x Dupond 4 ways female jump wires
-1. 1 x Dupond 3 ways female jump wires
+1 x Stripboard 4x6 cm with 2.54 pitch
+2 x JST 3 pin 2.54 male connectors
+2 x JST 3 pin 2.54 female connectors
+1 x JST 4 pin 2.54 male connectors
+1 x JST 4 pin 2.54 female connectors
+1 x KRE screw terminal block 2.54
+1 x Dupond 4 pin male conector
+1 x Dupond 3 pin male conector
+2 x Dupond 2 pin male conector
+1 x Dupond 4 ways female jump wires
+1 x Dupond 3 ways female jump wires
 
 ### Parts for PCB:
 
-1. 1 x SafetyPrinter PCB
-1. 3 x JST 4 pin 2.54 male connectors
-1. 3 x JST 4 pin 2.54 female connectors
-1. 3 x JST 3 pin 2.54 male connectors
-1. 3 x JST 3 pin 2.54 female connectors
-1. 5 x JST 3 pin 2.54 male connectors
-1. 5 x JST 3 pin 2.54 female connectors
-1. 1 x 1x40 pin header 2.54 (male for Arduino Uno of female for Arduino Nano)
+1 x SafetyPrinter PCB ([Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html))
+3 x JST 4 pin 2.54 male connectors
+3 x JST 4 pin 2.54 female connectors
+3 x JST 3 pin 2.54 male connectors
+3 x JST 3 pin 2.54 female connectors
+5 x JST 3 pin 2.54 male connectors
+5 x JST 3 pin 2.54 female connectors
+2 x 1x15 female pin header 2.54 (for Arduino Nano) (ref. https://pt.aliexpress.com/item/1005003610333849.html) or 1x 1x40 male pin header 2.54 (for Arduino Uno) (ref. https://pt.aliexpress.com/item/1005002577212594.html).
+
 
 ## Schematics
 
