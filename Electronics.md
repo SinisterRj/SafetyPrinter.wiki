@@ -76,11 +76,16 @@ You can find the updated schematics on the "schematics" folder of this project o
 If you decide to use the project PCB to assemble your Safety Printer, here are some tips about it.
 
 1. The board is designed to be compatible with Arduinos Uno and Nano, but you should use only ONE arduino at the time.
-1. The project is very flexible with optionals, the board is also flexible. For example, for each digital sensor you can use 2, 3 or 4 wire sensors, just soldering the right connector to the board. Two-wire sensors are the passive ones, that don't need any power, like mechanical switches that uses 5Vdc and signal pins. Three-wire sensors are the active sensors, those who need 5Vdc and GND to work, like the flame detector modules, that uses 5Vdc, ground and signal pins. Four-wire sensors are the active sensors who need a different voltage to operate, like the traditional smoke sensors, that uses 12 Vdc(provided by the buck step up converter), 5Vdc, ground and signal pins. On the pictures bellow you can see how to assemble the  connector on different possitions for 2,3 and 4 wire sensors respectivelly:
+1. The board has more pins that you probably will use. For example, the board has space for decoupling ceramic capacitors on digital sensors and connection for analog sensors up to 5 pins (5Vdc, 12Vdc, GND, signal and Aref) and 16x2 I2C LCD that should be used for advanced users that want to increment their system.
+1. The project is very flexible with optionals, the board is also flexible. For example, for each digital sensor you can use 2, 3 or 4 wire sensors, just soldering the right connector to the board. Two-wire sensors are the passive ones, that don't need any power, like mechanical switches that uses 5Vdc and signal pins. Three-wire sensors are the active sensors, those who need 5Vdc and GND to work, like the flame detector modules, that uses 5Vdc, ground and signal pins. Four-wire sensors are the active sensors who need a different voltage to operate, like the traditional smoke sensors, that uses 12 Vdc(provided by the buck step up converter), 5Vdc, ground and signal pins. On the pictures bellow you can see how to assemble the  connector on different possitions for 2,3 and 4 wire sensors respectivelly:\
 
 <img src="https://user-images.githubusercontent.com/81830673/189238535-813359e4-c2fa-4147-a30e-fa6f7bc7484e.jpg" alt="Two-wire" width="400">\
-_Two-wire_
+_Two-wire configuration_
+
 <img src="https://user-images.githubusercontent.com/81830673/189238550-85c72226-5081-49c4-8bf3-9e0d21718537.jpg" alt="Main board top" width="400">\
-_Three-wire_
+_Three-wire configuration_
+
 <img src="https://user-images.githubusercontent.com/81830673/189238549-1f730141-78ba-483e-9898-1388416e729c.jpg" alt="Main board top" width="400">\
-_Four-wire_
+_Four-wire configuration_
+
+
