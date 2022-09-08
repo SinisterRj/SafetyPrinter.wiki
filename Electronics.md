@@ -37,40 +37,37 @@ Safety Printer is a full customizable project, so the parts bellow are related t
 <tr><td>#</td><td>Qtd.</td><td>Description</td><td>Reference</td></tr>
 <tr><td colspan=4>Sensors and related parts</td></tr>
 <tr><td>1</td><td>1</td><td>Conventional 4-wire Smoke detector</td><td>https://www.aliexpress.com/item/1452113191.html</td></tr>
-<tr><td>1.1</td><td>1</td><td>Step up buck dc converter (note 1)</td><td>https://www.aliexpress.com/item/1005004177149903.html</td></tr>
-<tr><td>1.2</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
-<tr><td>2</td><td>2</td><td>3pin IR flame detectors module for arduino</td><td>https://www.aliexpress.com/item/1005001579535254.html</td></tr>
-<tr><td>2.1</td><td>2</td><td>1K 1/4 resistor</td><td></td></tr>
-<tr><td>3</td><td>1</td><td>Emergency push button</td><td>https://pt.aliexpress.com/item/1005003292322260.html</td></tr>
-<tr><td>3.1</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
-<tr><td>4</td><td>2</td><td>NTC 3950 100k thermistor</td><td>https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html</td></tr>
-<tr><td>4.1</td><td>2</td><td>4K7 1/4 resistor</td><td></td></tr>
+<tr><td>2</td><td>1</td><td>Step up buck dc converter (note 1)</td><td>https://www.aliexpress.com/item/1005004177149903.html</td></tr>
+<tr><td>3</td><td>2</td><td>3pin IR flame detectors module for arduino</td><td>https://www.aliexpress.com/item/1005001579535254.html</td></tr>
+<tr><td>4</td><td>1</td><td>Emergency push button</td><td>https://pt.aliexpress.com/item/1005003292322260.html</td></tr>
+<tr><td>5</td><td>2</td><td>NTC 3950 100k thermistor</td><td>https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html</td></tr>
+<tr><td colspan=4>Off board components</td></tr>
+<tr><td>6</td><td>1</td><td>Push button</td><td>https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html</td></tr>
+<tr><td>7</td><td>1</td><td>WS2812B LED chip PCB</td><td>https://www.aliexpress.com/item/1005002657432751.html</td></tr>
+<tr><td>8</td><td>1</td><td>5V Relay module</td><td>https://www.aliexpress.com/item/32649659086.html</td></tr>
 <tr><td colspan=4>PCB parts</td></tr>
-<tr><td>5</td><td>1</td><td>Arduino Uno or Nano</td><td></td></tr>
-<tr><td>6</td><td>1</td><td>5V Relay module</td><td>https://www.aliexpress.com/item/32649659086.html</td></tr>
-<tr><td>7</td><td>1</td><td>Push button</td><td>https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html</td></tr>
-<tr><td>7.1</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
-<tr><td>8</td><td>1</td><td>Electrolytic capacitor 10uF 25V</td><td></td></tr>
-<tr><td>9</td><td>1</td><td>WS2812B LED chip PCB</td><td>https://www.aliexpress.com/item/1005002657432751.html</td></tr>
-<tr><td>9.1</td><td>1</td><td>330R 1/4 resistor</td><td></td></tr>
-<tr><td>10</td><td>1</td><td>SafetyPrinter PCB</td><td>[Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html)</td></tr>
-
-
-
+<tr><td>9</td><td>1</td><td>SafetyPrinter PCB</td><td>[Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html)</td></tr>
+<tr><td>10</td><td>1</td><td>Arduino Uno or Nano</td><td></td></tr>
+<tr><td>11</td><td>1</td><td>Electrolytic capacitor 10uF 25V</td><td></td></tr>
+<tr><td>12</td><td>1</td><td>330R 1/4 resistor 5%</td><td></td></tr>
+<tr><td>13</td><td>5</td><td>1K 1/4 resistor 5%</td><td></td></tr>
+<tr><td>14</td><td>2</td><td>4K7 1/4 resistor 5%</td><td></td></tr>
+<tr><td>15</td><td>2</td><td>JST 4 pin 2.54 male connector</td><td>https://pt.aliexpress.com/item/4000126563819.html</td></tr>
+<tr><td>16</td><td>2</td><td>JST 4 pin 2.54 female connector</td><td></td></tr>
+<tr><td>17</td><td>4</td><td>JST 3 pin 2.54 male connector</td><td></td></tr>
+<tr><td>18</td><td>4</td><td>JST 3 pin 2.54 female connector</td><td></td></tr>
+<tr><td>19</td><td>4</td><td>JST 2 pin 2.54 male connector</td><td></td></tr>
+<tr><td>20</td><td>4</td><td>JST 2 pin 2.54 female connector</td><td></td></tr>
+<tr><td>21</td><td>4</td><td>JST 2 pin 2.54 female connector</td><td></td></tr>
+<tr><td>22</td><td>2</td><td>1x15 female pin header 2.54 (for Arduino Nano)</td><td>https://pt.aliexpress.com/item/1005003610333849.html</td></tr>
+<tr><td>22</td><td>1</td><td>1x40 male pin header 2.54 (for Arduino Uno)</td><td>https://pt.aliexpress.com/item/1005002577212594.html</td></tr>
+<tr><td>22</td><td>1</td><td>1x40 male pin header 2.54 (for Arduino Uno)</td><td>https://pt.aliexpress.com/item/1005002577212594.html</td></tr>
+<tr><td colspan=4>Wiring</td></tr>
+<tr><td>23</td><td>1</td><td>24 AWG 4P Silicone Wire</td><td>https://pt.aliexpress.com/item/32953105957.html</td></tr>
+https://pt.aliexpress.com/item/32953105957.html
 </table>
+
 Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
-
-
-### Parts for PCB:
-
-1 x SafetyPrinter PCB ([Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html))
-3 x JST 4 pin 2.54 male connectors
-3 x JST 4 pin 2.54 female connectors
-3 x JST 3 pin 2.54 male connectors
-3 x JST 3 pin 2.54 female connectors
-5 x JST 3 pin 2.54 male connectors
-5 x JST 3 pin 2.54 female connectors
-2 x 1x15 female pin header 2.54 (for Arduino Nano) (ref. https://pt.aliexpress.com/item/1005003610333849.html) or 1x 1x40 male pin header 2.54 (for Arduino Uno) (ref. https://pt.aliexpress.com/item/1005002577212594.html).
 
 ## Schematics
 
