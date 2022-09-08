@@ -1,13 +1,13 @@
 Unfortunately there is no place where you can buy a assembled Safety Printer MCU, so you must assemble it your own. You will need some basic electronics skills to do it (like soldering). At the end, you will have something like this:
 
 <img src="https://user-images.githubusercontent.com/81830673/121432010-88864680-c950-11eb-83a0-9adb8b8b4f0b.jpg" alt="Complete electronics assembly" width="400">\
-_Complete electronics assembly_
+_Complete electronics assembly on Stripboard_
 
 <img src="https://user-images.githubusercontent.com/81830673/121432015-8a500a00-c950-11eb-990d-f56c922d2154.jpg" alt="Main board top" width="400">\
-_Main board top_
+_Stripboard top_
 
 <img src="https://user-images.githubusercontent.com/81830673/121432028-8e7c2780-c950-11eb-94e6-bf818ea54b27.jpg" alt="Main board top" width="400">\
-_Main board bottom_
+_Stripboard bottom_
 
 Currently, you can assemble the Safety Printer MCU using a Stripboard in an old-school DIY way, or buy a SafetyPrinter PCB for a more professional look. If you choose the second option, you can quote the service at PCBWay ([Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html)) or any other PCB manufactorer such as JLCPCB.  
 
@@ -33,17 +33,17 @@ _Relay module inside PSU cover_
 Safety Printer is a full customizable project, so the parts bellow are related to the recomended configuration that includes: 1 smoke detector, 2 flame detectors, 1 emergency button, 2 temperature sensors and 1 neopixel LED. If you plan to use different sensors, so the bill of materials will change.
 
 ### Sensors and related parts:
-1. 1 x Smoke detector and:
-- 1 x Step up buck dc converter (note 1)
+1. 1 x Conventional 4-wire Smoke detector (ref. https://www.aliexpress.com/item/1452113191.html) and:
+- 1 x Step up buck dc converter (note 1) (ref. https://www.aliexpress.com/item/1005004177149903.html)
 - 1 x 1K 1/4 resistors
 
-1. 2 x IR flame detectors module for arduino and:
+1. 2 x 3pin IR flame detectors module for arduino (ref. https://www.aliexpress.com/item/1005001579535254.html) and:
 - 2 x 1K 1/4 resistors
 
-1. 1 x Emergency push button and:
+1. 1 x Emergency push button (ref. https://pt.aliexpress.com/item/1005003292322260.html) and:
 - 1 x 1K 1/4 resistors
 
-1. 2 x NTC 3950 100k thermistor and:
+1. 2 x NTC 3950 100k thermistor (ref. https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html) and:
 - 2 x 4K7 1/4 resistor
 
 Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
