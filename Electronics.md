@@ -1,4 +1,4 @@
-Unfortunately there is no place where you can buy a Safety Printer MCU, so you must assemble your own. You will need some basic electronics skills to do it (like soldering). At the end, you will have something like this:
+Unfortunately there is no place where you can buy a assembled Safety Printer MCU, so you must assemble it your own. You will need some basic electronics skills to do it (like soldering). At the end, you will have something like this:
 
 <img src="https://user-images.githubusercontent.com/81830673/121432010-88864680-c950-11eb-83a0-9adb8b8b4f0b.jpg" alt="Complete electronics assembly" width="400">\
 _Complete electronics assembly_
@@ -9,6 +9,8 @@ _Main board top_
 <img src="https://user-images.githubusercontent.com/81830673/121432028-8e7c2780-c950-11eb-94e6-bf818ea54b27.jpg" alt="Main board top" width="400">\
 _Main board bottom_
 
+Currently, you can assemble the Safety Printer MCU using a Stripboard in an old-school DIY way, or buy a SafetyPrinter PCB for a more professional look. If you choose the second option, you can quote the service at PCBWay ([Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html)) or any other PCB manufactorer such as JLCPCB.  
+
 ## Power relay
 
 One of the most important parts of the Safety Printer is the printer shutdown relay. It is responsible for turning off the printer when something unwanted happens (any sensor detects an abnormal situation). Ideally it must be installed before the power supply in order to mitigate a power supply failure. Therefore, you must select a relay with suitable specifications. The main concerns are:
@@ -16,6 +18,7 @@ One of the most important parts of the Safety Printer is the printer shutdown re
 1. Type: electromechanical relays with normal open contact will do the job well and provide a nice audible feedback;
 1. Rated voltage: must be equal to or higher than the outlet in your home (usually 220Vac or 110Vac);
 1. Rated amperage: must be greater than the printer needs. Usually this information is recorded on the power supply;
+1. Supply voltage: must be equal than the Arduino's digital output voltage (5 Vdc)
 
 **WARNING:** High voltages (such as 220 or 110Vac) are dangerous and can cause severe injury or death. Never open powered electrical equipments enclosures or make any modifications unless you have a full understanding of what you are doing and the risks involved. 
 
@@ -27,29 +30,38 @@ _Relay module inside PSU cover_
 
 ## Bill of Materials
 
+Safety Printer is a full customizable project, so the parts bellow are related to the recomended configuration that includes: 1 smoke detector, 2 flame detectors, 1 emergency button, 2 temperature sensors and 1 neopixel LED. If you plan to use different sensors, so the bill of materials will change.
+
+### Sensors and related parts:
+1. 1 x Smoke detector 
+- 1 x Step up buck dc converter (note 1)
+- 1 x 1K 1/4 resistors
+
+1. 2 x IR flame detectors module for arduino
+- 2 x 1K 1/4 resistors
+
+1. 1 x Emergency push button
+- 1 x 1K 1/4 resistors
+
+1. 2 x NTC 3950 100k thermistor
+- 2 x 4K7 1/4 resistor
+
+Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
+
 ### Mandatory Parts:
 
-1. 1 x Arduino nano
-1. 1 x Relay module
-1. 1 x Smoke detector
-1. 1 x Step up buck dc converter
-1. 2 x IR flame detectors module for arduino
-1. 1 x Emergency push button
-1. 2 x NTC 3950 100k thermistor
-1. 3 x 1K 1/4 resistors
-1. 2 x 470R 1/4 resistors
-1. 2 x 4K7 1/4 resistor
-1. 1 x Red LED
-1. 1 x Yellow LED
-1. 1 x Push button
-1. 1 x Power cable socket female (NEMA 5-15 or your local flavor)
-1. 1 x Power cable socket IEC 60320 C14 with 10A fuse
-1. 1 x Power cable IEC 60320 C13 10A
-1. 1 x Stripboard 4x6 cm with 2.54 pitch
+1. 1 x Arduino Uno or Nano
+1. 1 x 5V Relay module (ref. https://www.aliexpress.com/item/32649659086.html)
+1. 1 x Push button (ref. https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html)
+1. 1 x 1K 1/4 resistor
 1. 1 x Electrolytic capacitor 10uF 25V
+1. 1 x WS2812B LED chip PCB (ref.: https://www.aliexpress.com/item/1005002657432751.html)
+1. 1 x 330R 1/4 resistor
 
-### Optional Parts
 
+### Parts for Stripboard:
+
+1. 1 x Stripboard 4x6 cm with 2.54 pitch
 1. 2 x JST 3 pin 2.54 male connectors
 1. 2 x JST 3 pin 2.54 female connectors
 1. 1 x JST 4 pin 2.54 male connectors
@@ -60,6 +72,17 @@ _Relay module inside PSU cover_
 1. 2 x Dupond 2 pin male conector
 1. 1 x Dupond 4 ways female jump wires
 1. 1 x Dupond 3 ways female jump wires
+
+### Parts for PCB:
+
+1. 1 x SafetyPrinter PCB
+1. 3 x JST 4 pin 2.54 male connectors
+1. 3 x JST 4 pin 2.54 female connectors
+1. 3 x JST 3 pin 2.54 male connectors
+1. 3 x JST 3 pin 2.54 female connectors
+1. 5 x JST 3 pin 2.54 male connectors
+1. 5 x JST 3 pin 2.54 female connectors
+1. 1 x 1x40 pin header 2.54 (male for Arduino Uno of female for Arduino Nano)
 
 ## Schematics
 
