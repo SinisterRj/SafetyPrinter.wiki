@@ -33,44 +33,33 @@ _Relay module inside PSU cover_
 Safety Printer is a full customizable project, so the parts bellow are related to the recomended configuration that includes: 1 smoke detector, 2 flame detectors, 1 emergency button, 2 temperature sensors and 1 neopixel LED. If you plan to use different sensors, so the bill of materials will change.
 
 ### Sensors and related parts:
-1 x Conventional 4-wire Smoke detector (ref. https://www.aliexpress.com/item/1452113191.html) and:
-1 x Step up buck dc converter (note 1) (ref. https://www.aliexpress.com/item/1005004177149903.html)
-1 x 1K 1/4 resistors
+<table>
+<tr><td>#</td><td>Qtd.</td><td>Description</td><td>Reference</td></tr>
+<tr><td colspan=4>Sensors and related parts</td></tr>
+<tr><td>1</td><td>1</td><td>Conventional 4-wire Smoke detector</td><td>https://www.aliexpress.com/item/1452113191.html</td></tr>
+<tr><td>1.1</td><td>1</td><td>Step up buck dc converter (note 1)</td><td>https://www.aliexpress.com/item/1005004177149903.html</td></tr>
+<tr><td>1.2</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
+<tr><td>2</td><td>2</td><td>3pin IR flame detectors module for arduino</td><td>https://www.aliexpress.com/item/1005001579535254.html</td></tr>
+<tr><td>2.1</td><td>2</td><td>1K 1/4 resistor</td><td></td></tr>
+<tr><td>3</td><td>1</td><td>Emergency push button</td><td>https://pt.aliexpress.com/item/1005003292322260.html</td></tr>
+<tr><td>3.1</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
+<tr><td>4</td><td>2</td><td>NTC 3950 100k thermistor</td><td>https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html</td></tr>
+<tr><td>4.1</td><td>2</td><td>4K7 1/4 resistor</td><td></td></tr>
+<tr><td colspan=4>PCB parts</td></tr>
+<tr><td>5</td><td>1</td><td>Arduino Uno or Nano</td><td></td></tr>
+<tr><td>6</td><td>1</td><td>5V Relay module</td><td>https://www.aliexpress.com/item/32649659086.html</td></tr>
+<tr><td>7</td><td>1</td><td>Push button</td><td>https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html</td></tr>
+<tr><td>7.1</td><td>1</td><td>1K 1/4 resistor</td><td></td></tr>
+<tr><td>8</td><td>1</td><td>Electrolytic capacitor 10uF 25V</td><td></td></tr>
+<tr><td>9</td><td>1</td><td>WS2812B LED chip PCB</td><td>https://www.aliexpress.com/item/1005002657432751.html</td></tr>
+<tr><td>9.1</td><td>1</td><td>330R 1/4 resistor</td><td></td></tr>
+<tr><td>10</td><td>1</td><td>SafetyPrinter PCB</td><td>[Affiliate Link](https://www.pcbway.com/project/shareproject/Safety_Printer_MCU_Arduino_Shield_c0f3416c.html)</td></tr>
 
-2 x 3pin IR flame detectors module for arduino (ref. https://www.aliexpress.com/item/1005001579535254.html) and:
-2 x 1K 1/4 resistors
 
-1 x Emergency push button (ref. https://pt.aliexpress.com/item/1005003292322260.html) and:
-1 x 1K 1/4 resistors
 
-2 x NTC 3950 100k thermistor (ref. https://www.aliexpress.com/item/32827181556.html or https://pt.aliexpress.com/item/4000404645603.html) and:
-2 x 4K7 1/4 resistor
-
+</table>
 Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
 
-### Mandatory Parts:
-
-1 x Arduino Uno or Nano
-1 x 5V Relay module (ref. https://www.aliexpress.com/item/32649659086.html)
-1 x Push button (ref. https://www.aliexpress.com/item/1005003938244847.html or https://www.aliexpress.com/item/32953584375.html)
-1 x 1K 1/4 resistor
-1 x Electrolytic capacitor 10uF 25V
-1 x WS2812B LED chip PCB (ref.: https://www.aliexpress.com/item/1005002657432751.html)
-1 x 330R 1/4 resistor
-
-### Parts for Stripboard:
-
-1 x Stripboard 4x6 cm with 2.54 pitch
-2 x JST 3 pin 2.54 male connectors
-2 x JST 3 pin 2.54 female connectors
-1 x JST 4 pin 2.54 male connectors
-1 x JST 4 pin 2.54 female connectors
-1 x KRE screw terminal block 2.54
-1 x Dupond 4 pin male conector
-1 x Dupond 3 pin male conector
-2 x Dupond 2 pin male conector
-1 x Dupond 4 ways female jump wires
-1 x Dupond 3 ways female jump wires
 
 ### Parts for PCB:
 
@@ -83,9 +72,15 @@ Note 1: Step up buck dc converter must be of the same voltage as the smoke detec
 5 x JST 3 pin 2.54 female connectors
 2 x 1x15 female pin header 2.54 (for Arduino Nano) (ref. https://pt.aliexpress.com/item/1005003610333849.html) or 1x 1x40 male pin header 2.54 (for Arduino Uno) (ref. https://pt.aliexpress.com/item/1005002577212594.html).
 
-
 ## Schematics
 
 You can find the updated schematics on the "schematics" folder of this project on git-hub:
 [Schematics](https://github.com/SinisterRj/SafetyPrinter/tree/main/Schematics)
+
+## Assembling the PCB
+If you decide to use the project PCB to assemble your Safety Printer, here are some tips about it.
+
+1. The board is designed to be compatible with Arduinos Uno and Nano, but you should use only ONE arduino at the time.
+1. The project is very flexible with optionals, the board is also flexible. For example, for each digital sensor you can use 2, 3 or 4 wire sensors, just soldering the right connector to the board. Two-wire sensors are the passive ones, that don't need any power, like mechanical switches. Three-wire sensors are the active sensors, those who need 5Vdc to work, like the flame detector modules. Four-wire sensors are the active sensors who need a different voltage to operate, like the traditional smoke sensors. 
+
 
