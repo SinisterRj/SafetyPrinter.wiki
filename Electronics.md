@@ -33,17 +33,17 @@ _Relay module inside PSU cover_
 Safety Printer is a full customizable project, so the parts bellow are related to the recomended configuration that includes: 1 smoke detector, 2 flame detectors, 1 emergency button, 2 temperature sensors and 1 neopixel LED. If you plan to use different sensors, so the bill of materials will change.
 
 ### Sensors and related parts:
-1. 1 x Smoke detector 
+1. 1 x Smoke detector and:
 - 1 x Step up buck dc converter (note 1)
 - 1 x 1K 1/4 resistors
 
-1. 2 x IR flame detectors module for arduino
+1. 2 x IR flame detectors module for arduino and:
 - 2 x 1K 1/4 resistors
 
-1. 1 x Emergency push button
+1. 1 x Emergency push button and:
 - 1 x 1K 1/4 resistors
 
-1. 2 x NTC 3950 100k thermistor
+1. 2 x NTC 3950 100k thermistor and:
 - 2 x 4K7 1/4 resistor
 
 Note 1: Step up buck dc converter must be of the same voltage as the smoke detector's suply voltage, usually 12Vdc.
