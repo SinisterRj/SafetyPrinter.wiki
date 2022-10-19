@@ -24,3 +24,5 @@ Include all tested sensors to help other users to setup their Safety Printer. Pl
 | Manufacturer | Model | Link | Tester Comments |
 |--------|--------|--------------------|-----------------|
 | Generic | NTC 3950 100K | [https://produto.mercadolivre.com.br/MLB-905913818-3-pecas-termistor100-ntc3950cartucho-aquecedo-impressora-3d-_JM](https://produto.mercadolivre.com.br/MLB-905913818-3-pecas-termistor100-ntc3950cartucho-aquecedo-impressora-3d-_JM) | |
+| Generic | NTC 3950 100K | [https://s.click.aliexpress.com/e/_De1hFMf](https://s.click.aliexpress.com/e/_De1hFMf) | M3 screw |
+| Generic | NTC 3950 100K | [https://s.click.aliexpress.com/e/_DFOOT6b](https://s.click.aliexpress.com/e/_DFOOT6b) | |
